@@ -19,7 +19,8 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.shavuparmar.MyApp"
     },
     "platforms": [
       "ios",
@@ -29,6 +30,11 @@
     "newArchEnabled": true,
     "plugins": [
       "expo-font"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "78a1bc2f-184b-4fb2-bb00-d9059cdf91f6"
+      }
+    }
   }
 }
